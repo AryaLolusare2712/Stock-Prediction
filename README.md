@@ -1,7 +1,3 @@
-## License
-
-This project is licensed under the [MIT License](LICENSE).
-
 # 📈 Stock Price Prediction using Machine Learning
 
 ## Project contribution
@@ -84,3 +80,7 @@ pip install yfinance pandas scikit-learn matplotlib seaborn
 
 ### 3. Run the Notebook
 Open stock_prediction.ipynb in Jupyter Lab/Notebook or any compatible environment.
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
